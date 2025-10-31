@@ -1,0 +1,7 @@
+Tool: get_insider_sentiment
+Category: news_data
+Timestamp: 2025-10-31 12:19:00
+Parameters: ticker=IBM, curr_date=2024-01-31
+================================================================================
+
+Local Finnhub insider sentiment for IBM on 2024-01-31

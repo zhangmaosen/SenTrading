@@ -1,0 +1,7 @@
+Tool: get_global_news
+Category: news_data
+Timestamp: 2025-10-31 12:19:00
+Parameters: curr_date=2024-01-31, look_back_days=7, limit=5
+================================================================================
+
+OpenAI global news analysis from last 7 days to 2024-01-31 (max 5 articles)

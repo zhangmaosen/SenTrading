@@ -1,0 +1,12 @@
+Tool: get_earnings_call_transcript
+Category: news_data
+Timestamp: 2025-10-31 12:19:02
+Parameters: symbol=IBM, quarter=2024Q1
+================================================================================
+
+# Earnings Call Transcript for IBM (2024Q1)
+# Retrieved on: 2025-10-31 12:19:02
+
+{
+    "Information": "We have detected your API key as 16R8IQDFOO6SUXOJ and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly remove all daily rate limits."
+}

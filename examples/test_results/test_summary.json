@@ -1,0 +1,79 @@
+{
+  "timestamp": "2025-10-31 12:18:54",
+  "categories": {
+    "core_stock_apis": {
+      "get_stock_data": {
+        "status": "success",
+        "file": "/home/maosen/dev/SenTrading/examples/test_results/core_stock_apis/get_stock_data_result.txt",
+        "size": 1260,
+        "params": "symbol=IBM, start_date=2024-01-01, end_date=2024-01-31"
+      }
+    },
+    "technical_indicators": {
+      "get_indicators": {
+        "status": "success",
+        "file": "/home/maosen/dev/SenTrading/examples/test_results/technical_indicators/get_indicators_result.txt",
+        "size": 1554,
+        "params": "symbol=IBM, indicator=close_50_sma, curr_date=2024-01-31, look_back_days=100"
+      }
+    },
+    "fundamental_data": {
+      "get_fundamentals": {
+        "status": "success",
+        "file": "/home/maosen/dev/SenTrading/examples/test_results/fundamental_data/get_fundamentals_result.txt",
+        "size": 322,
+        "params": "ticker=IBM"
+      },
+      "get_balance_sheet": {
+        "status": "success",
+        "file": "/home/maosen/dev/SenTrading/examples/test_results/fundamental_data/get_balance_sheet_result.txt",
+        "size": 331,
+        "params": "ticker=IBM, freq=quarterly"
+      },
+      "get_cashflow": {
+        "status": "success",
+        "file": "/home/maosen/dev/SenTrading/examples/test_results/fundamental_data/get_cashflow_result.txt",
+        "size": 327,
+        "params": "ticker=IBM, freq=quarterly"
+      },
+      "get_income_statement": {
+        "status": "success",
+        "file": "/home/maosen/dev/SenTrading/examples/test_results/fundamental_data/get_income_statement_result.txt",
+        "size": 334,
+        "params": "ticker=IBM, freq=quarterly"
+      }
+    },
+    "news_data": {
+      "get_news": {
+        "status": "success",
+        "file": "/home/maosen/dev/SenTrading/examples/test_results/news_data/get_news_result.txt",
+        "size": 347,
+        "params": "ticker=IBM, start_date=2024-01-01, end_date=2024-01-31"
+      },
+      "get_global_news": {
+        "status": "success",
+        "file": "/home/maosen/dev/SenTrading/examples/test_results/news_data/get_global_news_result.txt",
+        "size": 75,
+        "params": "curr_date=2024-01-31, look_back_days=7, limit=5"
+      },
+      "get_insider_sentiment": {
+        "status": "success",
+        "file": "/home/maosen/dev/SenTrading/examples/test_results/news_data/get_insider_sentiment_result.txt",
+        "size": 53,
+        "params": "ticker=IBM, curr_date=2024-01-31"
+      },
+      "get_insider_transactions": {
+        "status": "success",
+        "file": "/home/maosen/dev/SenTrading/examples/test_results/news_data/get_insider_transactions_result.txt",
+        "size": 326,
+        "params": "ticker=IBM"
+      },
+      "get_earnings_call_transcript": {
+        "status": "success",
+        "file": "/home/maosen/dev/SenTrading/examples/test_results/news_data/get_earnings_call_transcript_result.txt",
+        "size": 339,
+        "params": "symbol=IBM, quarter=2024Q1"
+      }
+    }
+  }
+}
