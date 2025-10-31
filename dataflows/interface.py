@@ -4,7 +4,12 @@ Defines tool categories, vendor methods mapping, and intelligent routing.
 Based on TradingAgents framework architecture.
 """
 
-from .config import get_config
+import sys
+import os
+
+# Add parent directory to path to import root config
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from config import get_config
 
 # Tools organized by category
 TOOLS_CATEGORIES = {
