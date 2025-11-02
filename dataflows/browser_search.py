@@ -70,22 +70,21 @@ class BrowserSearchAgent:
             Dictionary containing search results and metadata
         """
         # Build the search task
-        task = f"使用Google搜索引擎搜索: {query}"
+        task = f"使用Google搜索引擎搜索: {query} "
         
         if start_date or end_date:
-            task += "\n\n使用以下Google搜索语法指定日期范围:"
-            task += "\n- after:YYYY-MM-DD：查找在指定日期之后发布的内容"
-            task += "\n- before:YYYY-MM-DD：查找在指定日期之前发布的内容"
+            
             
             if start_date and end_date:
-                task += f"\n搜索日期范围: after:{start_date} before:{end_date}"
+                task += f" after:{start_date} before:{end_date}"
             elif start_date:
-                task += f"\n搜索日期范围: after:{start_date}"
+                task += f"after:{start_date}"
             elif end_date:
-                task += f"\n搜索日期范围: before:{end_date}"
+                task += f"before:{end_date}"
         
         task += f"\n\n请获取最多 {max_results} 个搜索结果。"
         task += "\n返回的结果应包括：标题、URL、摘要等信息。"
+        task += "注意 after before是搜索query的一部分，不要单独输入"
         
         return await self._run_agent(task)
     
